@@ -196,6 +196,9 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:a-frame-signboard */
     case AFrameSignboard = 'pinhead:a-frame-signboard';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:a-frame-signboard-with-flush-left-text */
+    case AFrameSignboardWithFlushLeftText = 'pinhead:a-frame-signboard-with-flush-left-text';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:a-frame-tent */
     case AFrameTent = 'pinhead:a-frame-tent';
 
@@ -793,6 +796,9 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:barred-door */
     case BarredDoor = 'pinhead:barred-door';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:barred-fence */
+    case BarredFence = 'pinhead:barred-fence';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:barrel-with-bunghole */
     case BarrelWithBunghole = 'pinhead:barrel-with-bunghole';
 
@@ -828,6 +834,9 @@ enum Pinhead: string
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:bear-and-question-mark */
     case BearAndQuestionMark = 'pinhead:bear-and-question-mark';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:bear-behind-barred-fence */
+    case BearBehindBarredFence = 'pinhead:bear-behind-barred-fence';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:bear-on-zoo-uppercase */
     case BearOnZooUppercase = 'pinhead:bear-on-zoo-uppercase';
@@ -1084,6 +1093,9 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:bison */
     case Bison = 'pinhead:bison';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:bison-behind-barred-fence */
+    case BisonBehindBarredFence = 'pinhead:bison-behind-barred-fence';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:bison-on-zoo-uppercase */
     case BisonOnZooUppercase = 'pinhead:bison-on-zoo-uppercase';
 
@@ -1120,6 +1132,9 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:book */
     case Book = 'pinhead:book';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:book-in-slot */
+    case BookInSlot = 'pinhead:book-in-slot';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:book-stack */
     case BookStack = 'pinhead:book-stack';
 
@@ -1134,6 +1149,18 @@ enum Pinhead: string
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:book-with-bookmark-in-slot */
     case BookWithBookmarkInSlot = 'pinhead:book-with-bookmark-in-slot';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:book-with-cover-text */
+    case BookWithCoverText = 'pinhead:book-with-cover-text';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:book-with-cover-text-and-bookmark */
+    case BookWithCoverTextAndBookmark = 'pinhead:book-with-cover-text-and-bookmark';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:book-with-cover-text-and-bookmark-in-slot */
+    case BookWithCoverTextAndBookmarkInSlot = 'pinhead:book-with-cover-text-and-bookmark-in-slot';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:book-with-cover-text-in-slot */
+    case BookWithCoverTextInSlot = 'pinhead:book-with-cover-text-in-slot';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:book-with-dna */
     case BookWithDna = 'pinhead:book-with-dna';
@@ -1318,8 +1345,20 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:briefcase-with-open-book */
     case BriefcaseWithOpenBook = 'pinhead:briefcase-with-open-book';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:briefcase-with-palette */
+    case BriefcaseWithPalette = 'pinhead:briefcase-with-palette';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:briefcase-with-pawprint */
     case BriefcaseWithPawprint = 'pinhead:briefcase-with-pawprint';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:briefcase-with-pen */
+    case BriefcaseWithPen = 'pinhead:briefcase-with-pen';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:briefcase-with-pen-nib-bottom-right */
+    case BriefcaseWithPenNibBottomRight = 'pinhead:briefcase-with-pen-nib-bottom-right';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:briefcase-with-pencil */
+    case BriefcaseWithPencil = 'pinhead:briefcase-with-pencil';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:briefcase-with-phone-top-right */
     case BriefcaseWithPhoneTopRight = 'pinhead:briefcase-with-phone-top-right';
@@ -1572,6 +1611,9 @@ enum Pinhead: string
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:campsite-over-waters */
     case CampsiteOverWaters = 'pinhead:campsite-over-waters';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:campsite-under-flush-left-text */
+    case CampsiteUnderFlushLeftText = 'pinhead:campsite-under-flush-left-text';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:campsite-under-list-beside-checkmark */
     case CampsiteUnderListBesideCheckmark = 'pinhead:campsite-under-list-beside-checkmark';
@@ -1978,6 +2020,9 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:celtic-cross */
     case CelticCross = 'pinhead:celtic-cross';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:centered-text */
+    case CenteredText = 'pinhead:centered-text';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:chainsaw */
     case Chainsaw = 'pinhead:chainsaw';
 
@@ -2326,6 +2371,9 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:conifer-tree-and-oval-broadleaved-tree */
     case ConiferTreeAndOvalBroadleavedTree = 'pinhead:conifer-tree-and-oval-broadleaved-tree';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:conifer-tree-and-tag */
+    case ConiferTreeAndTag = 'pinhead:conifer-tree-and-tag';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:conifer-tree-beside-conifer-tree */
     case ConiferTreeBesideConiferTree = 'pinhead:conifer-tree-beside-conifer-tree';
 
@@ -2548,6 +2596,9 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:deer-head */
     case DeerHead = 'pinhead:deer-head';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:deer-head-under-flush-left-text */
+    case DeerHeadUnderFlushLeftText = 'pinhead:deer-head-under-flush-left-text';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:deer-head-under-list-beside-checkmark */
     case DeerHeadUnderListBesideCheckmark = 'pinhead:deer-head-under-list-beside-checkmark';
 
@@ -2680,6 +2731,9 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:dog-sitting-and-question-mark */
     case DogSittingAndQuestionMark = 'pinhead:dog-sitting-and-question-mark';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:dog-sitting-behind-barred-fence */
+    case DogSittingBehindBarredFence = 'pinhead:dog-sitting-behind-barred-fence';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:dog-sitting-wearing-collar */
     case DogSittingWearingCollar = 'pinhead:dog-sitting-wearing-collar';
 
@@ -2736,6 +2790,24 @@ enum Pinhead: string
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:dog-wearing-harness-on-leash */
     case DogWearingHarnessOnLeash = 'pinhead:dog-wearing-harness-on-leash';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:dogeared-paper */
+    case DogearedPaper = 'pinhead:dogeared-paper';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:dogeared-paper-outline */
+    case DogearedPaperOutline = 'pinhead:dogeared-paper-outline';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:dogeared-paper-outline-atop-paper-outline */
+    case DogearedPaperOutlineAtopPaperOutline = 'pinhead:dogeared-paper-outline-atop-paper-outline';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:dogeared-paper-outline-with-justified-text */
+    case DogearedPaperOutlineWithJustifiedText = 'pinhead:dogeared-paper-outline-with-justified-text';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:dogeared-paper-outline-with-justified-text-atop-paper-outline-with-justified-text */
+    case DogearedPaperOutlineWithJustifiedTextAtopPaperOutlineWithJustifiedText = 'pinhead:dogeared-paper-outline-with-justified-text-atop-paper-outline-with-justified-text';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:dogeared-paper-with-justified-text */
+    case DogearedPaperWithJustifiedText = 'pinhead:dogeared-paper-with-justified-text';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:dollar */
     case Dollar = 'pinhead:dollar';
@@ -3265,6 +3337,9 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:fish-head-beside-barbed-hook-on-line-under-water */
     case FishHeadBesideBarbedHookOnLineUnderWater = 'pinhead:fish-head-beside-barbed-hook-on-line-under-water';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:fish-head-beside-barbed-hook-under-flush-left-text */
+    case FishHeadBesideBarbedHookUnderFlushLeftText = 'pinhead:fish-head-beside-barbed-hook-under-flush-left-text';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:fish-head-beside-barbed-hook-under-paragraph */
     case FishHeadBesideBarbedHookUnderParagraph = 'pinhead:fish-head-beside-barbed-hook-under-paragraph';
 
@@ -3279,6 +3354,9 @@ enum Pinhead: string
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:fish-under-fillet-knife */
     case FishUnderFilletKnife = 'pinhead:fish-under-fillet-knife';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:fish-under-flush-left-text */
+    case FishUnderFlushLeftText = 'pinhead:fish-under-flush-left-text';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:fish-under-list-beside-checkmark */
     case FishUnderListBesideCheckmark = 'pinhead:fish-under-list-beside-checkmark';
@@ -3408,6 +3486,12 @@ enum Pinhead: string
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:flush-curb-with-question-mark */
     case FlushCurbWithQuestionMark = 'pinhead:flush-curb-with-question-mark';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:flush-left-text */
+    case FlushLeftText = 'pinhead:flush-left-text';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:flush-right-text */
+    case FlushRightText = 'pinhead:flush-right-text';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:flying-saucer */
     case FlyingSaucer = 'pinhead:flying-saucer';
@@ -3667,7 +3751,10 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:gazebo */
     case Gazebo = 'pinhead:gazebo';
 
-    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:genie-lamp-with-stardust */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/pinhead?icon=pinhead:genie-lamp-with-stardust
+     */
     case GenieLampWithStardust = 'pinhead:genie-lamp-with-stardust';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:georgia-us */
@@ -3702,6 +3789,9 @@ enum Pinhead: string
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:giraffe */
     case Giraffe = 'pinhead:giraffe';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:giraffe-behind-barred-fence */
+    case GiraffeBehindBarredFence = 'pinhead:giraffe-behind-barred-fence';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:glider-circles */
     case GliderCircles = 'pinhead:glider-circles';
@@ -4312,6 +4402,9 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:junk-car */
     case JunkCar = 'pinhead:junk-car';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:justified-text */
+    case JustifiedText = 'pinhead:justified-text';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:k */
     case K = 'pinhead:k';
 
@@ -4512,6 +4605,9 @@ enum Pinhead: string
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:lion-and-whistle */
     case LionAndWhistle = 'pinhead:lion-and-whistle';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:lion-behind-barred-fence */
+    case LionBehindBarredFence = 'pinhead:lion-behind-barred-fence';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:lion-on-zoo-uppercase */
     case LionOnZooUppercase = 'pinhead:lion-on-zoo-uppercase';
@@ -4788,6 +4884,9 @@ enum Pinhead: string
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:memorial-stone-with-ankh */
     case MemorialStoneWithAnkh = 'pinhead:memorial-stone-with-ankh';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:memorial-stone-with-centered-text */
+    case MemorialStoneWithCenteredText = 'pinhead:memorial-stone-with-centered-text';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:memorial-stone-with-dharma-wheel */
     case MemorialStoneWithDharmaWheel = 'pinhead:memorial-stone-with-dharma-wheel';
@@ -5539,6 +5638,9 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:paintbrush */
     case Paintbrush = 'pinhead:paintbrush';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:paintbrush-with-line */
+    case PaintbrushWithLine = 'pinhead:paintbrush-with-line';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:palace */
     case Palace = 'pinhead:palace';
 
@@ -5560,8 +5662,23 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:papal-cross */
     case PapalCross = 'pinhead:papal-cross';
 
-    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:paper-and-pencil */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/pinhead?icon=pinhead:paper-and-pencil
+     */
     case PaperAndPencil = 'pinhead:paper-and-pencil';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:paper-outline-with-justified-text */
+    case PaperOutlineWithJustifiedText = 'pinhead:paper-outline-with-justified-text';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:paper-outline-with-justified-text-beside-pencil */
+    case PaperOutlineWithJustifiedTextBesidePencil = 'pinhead:paper-outline-with-justified-text-beside-pencil';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:paper-with-justified-text */
+    case PaperWithJustifiedText = 'pinhead:paper-with-justified-text';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:paper-with-justified-text-beside-pencil */
+    case PaperWithJustifiedTextBesidePencil = 'pinhead:paper-with-justified-text-beside-pencil';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:paperclip */
     case Paperclip = 'pinhead:paperclip';
@@ -5644,17 +5761,41 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:peace-sign */
     case PeaceSign = 'pinhead:peace-sign';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pen */
+    case Pen = 'pinhead:pen';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pen-nib */
     case PenNib = 'pinhead:pen-nib';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pen-nib-bottom-right */
+    case PenNibBottomRight = 'pinhead:pen-nib-bottom-right';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pen-nib-down */
+    case PenNibDown = 'pinhead:pen-nib-down';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pen-nib-up */
+    case PenNibUp = 'pinhead:pen-nib-up';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pen-with-line */
+    case PenWithLine = 'pinhead:pen-with-line';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pencil */
+    case Pencil = 'pinhead:pencil';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pencil-and-apple */
     case PencilAndApple = 'pinhead:pencil-and-apple';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pencil-beside-pen */
+    case PencilBesidePen = 'pinhead:pencil-beside-pen';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pencil-beside-ruler */
     case PencilBesideRuler = 'pinhead:pencil-beside-ruler';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pencil-bottom-left-to-square-outline */
     case PencilBottomLeftToSquareOutline = 'pinhead:pencil-bottom-left-to-square-outline';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pencil-with-line */
+    case PencilWithLine = 'pinhead:pencil-with-line';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pennsylvania */
     case Pennsylvania = 'pinhead:pennsylvania';
@@ -5889,6 +6030,9 @@ enum Pinhead: string
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:person-driving-motorboat-on-water */
     case PersonDrivingMotorboatOnWater = 'pinhead:person-driving-motorboat-on-water';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:person-driving-motorboat-on-water-under-flush-left-text */
+    case PersonDrivingMotorboatOnWaterUnderFlushLeftText = 'pinhead:person-driving-motorboat-on-water-under-flush-left-text';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:person-driving-motorboat-on-water-under-paragraph */
     case PersonDrivingMotorboatOnWaterUnderParagraph = 'pinhead:person-driving-motorboat-on-water-under-paragraph';
@@ -6805,6 +6949,36 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pipe */
     case Pipe = 'pinhead:pipe';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pixel-0 */
+    case Pixel_0 = 'pinhead:pixel-0';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pixel-1 */
+    case Pixel_1 = 'pinhead:pixel-1';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pixel-2 */
+    case Pixel_2 = 'pinhead:pixel-2';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pixel-3 */
+    case Pixel_3 = 'pinhead:pixel-3';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pixel-4 */
+    case Pixel_4 = 'pinhead:pixel-4';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pixel-5 */
+    case Pixel_5 = 'pinhead:pixel-5';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pixel-6 */
+    case Pixel_6 = 'pinhead:pixel-6';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pixel-7 */
+    case Pixel_7 = 'pinhead:pixel-7';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pixel-8 */
+    case Pixel_8 = 'pinhead:pixel-8';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pixel-9 */
+    case Pixel_9 = 'pinhead:pixel-9';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pixel-anchor */
     case PixelAnchor = 'pinhead:pixel-anchor';
 
@@ -7023,6 +7197,9 @@ enum Pinhead: string
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pixel-transit-vehicle-on-railway-track */
     case PixelTransitVehicleOnRailwayTrack = 'pinhead:pixel-transit-vehicle-on-railway-track';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pixel-unicycle */
+    case PixelUnicycle = 'pinhead:pixel-unicycle';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pixel-water */
     case PixelWater = 'pinhead:pixel-water';
@@ -7537,6 +7714,9 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:round-rock */
     case RoundRock = 'pinhead:round-rock';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:round-rock-with-centered-text */
+    case RoundRockWithCenteredText = 'pinhead:round-rock-with-centered-text';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:round-rock-with-inscription */
     case RoundRockWithInscription = 'pinhead:round-rock-with-inscription';
 
@@ -7933,6 +8113,9 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:shopping-bag-with-open-book */
     case ShoppingBagWithOpenBook = 'pinhead:shopping-bag-with-open-book';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:shopping-bag-with-palette */
+    case ShoppingBagWithPalette = 'pinhead:shopping-bag-with-palette';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:shopping-bag-with-pawprint */
     case ShoppingBagWithPawprint = 'pinhead:shopping-bag-with-pawprint';
 
@@ -7999,7 +8182,10 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:shuffleboard-court-with-pucks */
     case ShuffleboardCourtWithPucks = 'pinhead:shuffleboard-court-with-pucks';
 
-    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:sign */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/pinhead?icon=pinhead:sign
+     */
     case Sign = 'pinhead:sign';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:sign-beside-bench-with-backrest */
@@ -8014,8 +8200,32 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:sign-beside-taxi */
     case SignBesideTaxi = 'pinhead:sign-beside-taxi';
 
-    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:signboard */
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:sign-on-post */
+    case SignOnPost = 'pinhead:sign-on-post';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:sign-on-post-with-base-plate */
+    case SignOnPostWithBasePlate = 'pinhead:sign-on-post-with-base-plate';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:sign-with-flush-left-text-on-post */
+    case SignWithFlushLeftTextOnPost = 'pinhead:sign-with-flush-left-text-on-post';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:sign-with-flush-left-text-on-post-with-base-plate */
+    case SignWithFlushLeftTextOnPostWithBasePlate = 'pinhead:sign-with-flush-left-text-on-post-with-base-plate';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:sign-with-justified-text-on-post-with-base-plate */
+    case SignWithJustifiedTextOnPostWithBasePlate = 'pinhead:sign-with-justified-text-on-post-with-base-plate';
+
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/pinhead?icon=pinhead:signboard
+     */
     case Signboard = 'pinhead:signboard';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:signboard-outline-with-centered-text */
+    case SignboardOutlineWithCenteredText = 'pinhead:signboard-outline-with-centered-text';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:signboard-with-centered-text */
+    case SignboardWithCenteredText = 'pinhead:signboard-with-centered-text';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:silo */
     case Silo = 'pinhead:silo';
@@ -8272,6 +8482,9 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:spiky-fish-under-fillet-knife */
     case SpikyFishUnderFilletKnife = 'pinhead:spiky-fish-under-fillet-knife';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:spiky-fish-under-flush-left-text */
+    case SpikyFishUnderFlushLeftText = 'pinhead:spiky-fish-under-flush-left-text';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:spiky-fish-under-list-beside-checkmark */
     case SpikyFishUnderListBesideCheckmark = 'pinhead:spiky-fish-under-list-beside-checkmark';
 
@@ -8353,6 +8566,18 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:spoon-beside-table-knife-under-gabled-roof */
     case SpoonBesideTableKnifeUnderGabledRoof = 'pinhead:spoon-beside-table-knife-under-gabled-roof';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:spouted-oil-lamp */
+    case SpoutedOilLamp = 'pinhead:spouted-oil-lamp';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:spouted-oil-lamp-with-flame */
+    case SpoutedOilLampWithFlame = 'pinhead:spouted-oil-lamp-with-flame';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:spouted-oil-lamp-with-smoke-curl */
+    case SpoutedOilLampWithSmokeCurl = 'pinhead:spouted-oil-lamp-with-smoke-curl';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:spouted-oil-lamp-with-stardust */
+    case SpoutedOilLampWithStardust = 'pinhead:spouted-oil-lamp-with-stardust';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:spray-paint-can */
     case SprayPaintCan = 'pinhead:spray-paint-can';
 
@@ -8400,6 +8625,9 @@ enum Pinhead: string
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:squat-rock */
     case SquatRock = 'pinhead:squat-rock';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:squat-rock-with-centered-text */
+    case SquatRockWithCenteredText = 'pinhead:squat-rock-with-centered-text';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:squat-rock-with-inscription */
     case SquatRockWithInscription = 'pinhead:squat-rock-with-inscription';
@@ -9568,6 +9796,9 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:unicorn-rearing */
     case UnicornRearing = 'pinhead:unicorn-rearing';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:unicycle */
+    case Unicycle = 'pinhead:unicycle';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:utah */
     case Utah = 'pinhead:utah';
 
@@ -9852,6 +10083,9 @@ enum Pinhead: string
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:water-pipe-return-bend-with-motor-and-handle */
     case WaterPipeReturnBendWithMotorAndHandle = 'pinhead:water-pipe-return-bend-with-motor-and-handle';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:water-standpipe-with-base-plate-and-pump-handle */
+    case WaterStandpipeWithBasePlateAndPumpHandle = 'pinhead:water-standpipe-with-base-plate-and-pump-handle';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:water-standpipe-with-handle */
     case WaterStandpipeWithHandle = 'pinhead:water-standpipe-with-handle';

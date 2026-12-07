@@ -47,8 +47,8 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `pinhead` |
-| Icons | 2,878 |
-| Deprecated icons | 59 (hidden by Iconify, still rendered) |
+| Icons | 2,938 |
+| Deprecated icons | 63 (hidden by Iconify, still rendered) |
 | Author | [Quincy Morgan](https://github.com/waysidemapping/pinhead) |
 | License | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) (`CC0-1.0`) |
 | Category | Location |
