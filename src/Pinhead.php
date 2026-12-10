@@ -1411,6 +1411,12 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:bull */
     case Bull = 'pinhead:bull';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:bull-behind-barred-fence */
+    case BullBehindBarredFence = 'pinhead:bull-behind-barred-fence';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:bull-on-cattle-grid */
+    case BullOnCattleGrid = 'pinhead:bull-on-cattle-grid';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:bulldozer */
     case Bulldozer = 'pinhead:bulldozer';
 
@@ -1992,6 +1998,9 @@ enum Pinhead: string
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:cattle-grid */
     case CattleGrid = 'pinhead:cattle-grid';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:cattle-grid-top */
+    case CattleGridTop = 'pinhead:cattle-grid-top';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:cave */
     case Cave = 'pinhead:cave';
@@ -2794,6 +2803,9 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:dogeared-paper */
     case DogearedPaper = 'pinhead:dogeared-paper';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:dogeared-paper-atop-paper */
+    case DogearedPaperAtopPaper = 'pinhead:dogeared-paper-atop-paper';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:dogeared-paper-outline */
     case DogearedPaperOutline = 'pinhead:dogeared-paper-outline';
 
@@ -2808,6 +2820,9 @@ enum Pinhead: string
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:dogeared-paper-with-justified-text */
     case DogearedPaperWithJustifiedText = 'pinhead:dogeared-paper-with-justified-text';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:dogeared-paper-with-justified-text-atop-paper-with-justified-text */
+    case DogearedPaperWithJustifiedTextAtopPaperWithJustifiedText = 'pinhead:dogeared-paper-with-justified-text-atop-paper-with-justified-text';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:dollar */
     case Dollar = 'pinhead:dollar';
@@ -7914,6 +7929,9 @@ enum Pinhead: string
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:sea-lion-and-whistle */
     case SeaLionAndWhistle = 'pinhead:sea-lion-and-whistle';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:sea-lion-behind-barred-fence */
+    case SeaLionBehindBarredFence = 'pinhead:sea-lion-behind-barred-fence';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:sea-star */
     case SeaStar = 'pinhead:sea-star';
