@@ -1174,11 +1174,17 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:book-with-greek-cross */
     case BookWithGreekCross = 'pinhead:book-with-greek-cross';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:book-with-heart */
+    case BookWithHeart = 'pinhead:book-with-heart';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:book-with-heavy-six-point-asterisk */
     case BookWithHeavySixPointAsterisk = 'pinhead:book-with-heavy-six-point-asterisk';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:book-with-info-i */
     case BookWithInfoI = 'pinhead:book-with-info-i';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:book-with-map-pin-with-dot */
+    case BookWithMapPinWithDot = 'pinhead:book-with-map-pin-with-dot';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:book-with-molar-tooth */
     case BookWithMolarTooth = 'pinhead:book-with-molar-tooth';
@@ -2212,6 +2218,9 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:club-chair */
     case ClubChair = 'pinhead:club-chair';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:club-chair-and-tag */
+    case ClubChairAndTag = 'pinhead:club-chair-and-tag';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:cocktail */
     case Cocktail = 'pinhead:cocktail';
 
@@ -3049,11 +3058,23 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:eaved-gabled-building-with-chimney-and-door */
     case EavedGabledBuildingWithChimneyAndDoor = 'pinhead:eaved-gabled-building-with-chimney-and-door';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:eaved-gabled-building-with-chimney-and-door-in-water */
+    case EavedGabledBuildingWithChimneyAndDoorInWater = 'pinhead:eaved-gabled-building-with-chimney-and-door-in-water';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:eaved-gabled-building-with-chimney-and-window */
     case EavedGabledBuildingWithChimneyAndWindow = 'pinhead:eaved-gabled-building-with-chimney-and-window';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:eaved-gabled-building-with-chimney-in-waters */
+    case EavedGabledBuildingWithChimneyInWaters = 'pinhead:eaved-gabled-building-with-chimney-in-waters';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:eaved-gabled-building-with-door */
     case EavedGabledBuildingWithDoor = 'pinhead:eaved-gabled-building-with-door';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:eaved-gabled-building-with-door-above-water */
+    case EavedGabledBuildingWithDoorAboveWater = 'pinhead:eaved-gabled-building-with-door-above-water';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:eaved-gabled-building-with-door-above-waters */
+    case EavedGabledBuildingWithDoorAboveWaters = 'pinhead:eaved-gabled-building-with-door-above-waters';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:eaved-gabled-building-with-fireplace-and-chimney */
     case EavedGabledBuildingWithFireplaceAndChimney = 'pinhead:eaved-gabled-building-with-fireplace-and-chimney';
@@ -7210,6 +7231,9 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pixel-three-inch-floppy-disk */
     case PixelThreeInchFloppyDisk = 'pinhead:pixel-three-inch-floppy-disk';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pixel-three-point-five-inch-floppy-disk */
+    case PixelThreePointFiveInchFloppyDisk = 'pinhead:pixel-three-point-five-inch-floppy-disk';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pixel-transit-vehicle-on-railway-track */
     case PixelTransitVehicleOnRailwayTrack = 'pinhead:pixel-transit-vehicle-on-railway-track';
 
@@ -8641,6 +8665,9 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:square-with-square-dot */
     case SquareWithSquareDot = 'pinhead:square-with-square-dot';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:squash-ball */
+    case SquashBall = 'pinhead:squash-ball';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:squat-rock */
     case SquatRock = 'pinhead:squat-rock';
 
@@ -9253,6 +9280,9 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:three-plus-over-water */
     case ThreePlusOverWater = 'pinhead:three-plus-over-water';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:three-point-five-inch-floppy-disk */
+    case ThreePointFiveInchFloppyDisk = 'pinhead:three-point-five-inch-floppy-disk';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:three-stacked-banknotes */
     case ThreeStackedBanknotes = 'pinhead:three-stacked-banknotes';
 
@@ -9816,6 +9846,9 @@ enum Pinhead: string
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:unicycle */
     case Unicycle = 'pinhead:unicycle';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:unicycle-and-tag */
+    case UnicycleAndTag = 'pinhead:unicycle-and-tag';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:utah */
     case Utah = 'pinhead:utah';
