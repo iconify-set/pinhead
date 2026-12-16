@@ -2131,7 +2131,10 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:circle-outline-with-dot-outline */
     case CircleOutlineWithDotOutline = 'pinhead:circle-outline-with-dot-outline';
 
-    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:circle-outline-with-star */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/pinhead?icon=pinhead:circle-outline-with-star
+     */
     case CircleOutlineWithStar = 'pinhead:circle-outline-with-star';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:circle-outline-with-top-left-quarter-and-bottom-right-quarter */
@@ -2343,6 +2346,9 @@ enum Pinhead: string
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:compass-rose */
     case CompassRose = 'pinhead:compass-rose';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:compass-rose-in-circle */
+    case CompassRoseInCircle = 'pinhead:compass-rose-in-circle';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:compass-rose-in-circle-outline */
     case CompassRoseInCircleOutline = 'pinhead:compass-rose-in-circle-outline';
@@ -5839,6 +5845,12 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pennsylvania-with-capital-star */
     case PennsylvaniaWithCapitalStar = 'pinhead:pennsylvania-with-capital-star';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pentagram */
+    case Pentagram = 'pinhead:pentagram';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pentagram-in-circle */
+    case PentagramInCircle = 'pinhead:pentagram-in-circle';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pentagram-in-circle-outline */
     case PentagramInCircleOutline = 'pinhead:pentagram-in-circle-outline';
 
@@ -7224,6 +7236,9 @@ enum Pinhead: string
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pixel-star */
     case PixelStar = 'pinhead:pixel-star';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pixel-star-in-circle */
+    case PixelStarInCircle = 'pinhead:pixel-star-in-circle';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:pixel-taxi */
     case PixelTaxi = 'pinhead:pixel-taxi';
@@ -8692,6 +8707,12 @@ enum Pinhead: string
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:star-and-crescent-on-square */
     case StarAndCrescentOnSquare = 'pinhead:star-and-crescent-on-square';
 
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:star-in-circle */
+    case StarInCircle = 'pinhead:star-in-circle';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:star-in-circle-outline */
+    case StarInCircleOutline = 'pinhead:star-in-circle-outline';
+
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:star-of-david */
     case StarOfDavid = 'pinhead:star-of-david';
 
@@ -9702,6 +9723,9 @@ enum Pinhead: string
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:tube-and-toothbrush */
     case TubeAndToothbrush = 'pinhead:tube-and-toothbrush';
+
+    /** @see https://icones.js.org/collection/pinhead?icon=pinhead:tube-beside-toothbrush */
+    case TubeBesideToothbrush = 'pinhead:tube-beside-toothbrush';
 
     /** @see https://icones.js.org/collection/pinhead?icon=pinhead:tulip */
     case Tulip = 'pinhead:tulip';
